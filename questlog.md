@@ -9,3 +9,16 @@ Immer wieder stieß Markus auf verschiedene Monster wie Goblins, Gnolle und soga
 Schließlich erreichte Markus einen versteckten Raum im Dungeon, in dem ein mysteriöser alter Zwerg auf ihn wartete. Dieser Zwerg entpuppte sich als ein Händler und besaß einen kleinen Shop, in dem er nützliche Gegenstände und Lebensmittel verkaufte. Markus trat ein und begann mit dem Zwerg zu verhandeln.
 
 Erfrischt und gestärkt machte sich Markus auf den Weg, um die letzte Etappe seiner Quest zu erfüllen. Er kämpfte gegen eine Horde von untoten Kreaturen und bestand Prüfungen, die kaum ein anderer Held überlebt hätte.
+
+
+
+\------------------------
+
+
+
+Nach Stunden des Marsches gelangte Markus an ein gewaltiges Steintor, das tief im Inneren des Dungeons verborgen lag. Alte Runen waren in den Fels geschlagen, und ein kalter Luftzug drang durch die Ritzen. Als Markus seine Hand auf das Tor legte, begannen die Zeichen schwach zu leuchten.
+
+Mit einem dumpfen Grollen öffnete sich der Durchgang.
+
+Dahinter lag eine riesige Halle, deren Decke im Dunkel verschwand. In der Mitte des Raumes stand ein steinerner Altar. Auf ihm ruhte das Amulett, nach dem Markus so lange gesucht hatte. Doch kaum trat er näher, erhob sich aus den Schatten eine gewaltige Gestalt. Ein uralter Wächter, halb Knochen, halb Rüstung, versperrte ihm den Weg.
+
