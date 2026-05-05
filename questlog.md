@@ -10,9 +10,7 @@ Schließlich erreichte Markus einen versteckten Raum im Dungeon, in dem ein myst
 
 Erfrischt und gestärkt machte sich Markus auf den Weg, um die letzte Etappe seiner Quest zu erfüllen. Er kämpfte gegen eine Horde von untoten Kreaturen und bestand Prüfungen, die kaum ein anderer Held überlebt hätte.
 
-
-
-\------------------------
+------------------------
 
 
 
@@ -22,3 +20,9 @@ Mit einem dumpfen Grollen öffnete sich der Durchgang.
 
 Dahinter lag eine riesige Halle, deren Decke im Dunkel verschwand. In der Mitte des Raumes stand ein steinerner Altar. Auf ihm ruhte das Amulett, nach dem Markus so lange gesucht hatte. Doch kaum trat er näher, erhob sich aus den Schatten eine gewaltige Gestalt. Ein uralter Wächter, halb Knochen, halb Rüstung, versperrte ihm den Weg.
 
+=======
+Schließlich erreichte Markus sein Ziel - den versteckten Schrein, an dem er die Quest erfüllen musste. Dort stand das strahlende Amulet und wartete auf ihn.
+
+Markus kehrte als Held in sein Dorf zurück und wurde von allen gefeiert. Sein Abenteuer im Dungeon hatte ihn nicht nur gestärkt, sondern auch zu einem wahren Helden gemacht, der das Land vor dem Bösen beschützte.
+
+Und so endet die Geschichte von Markus, dem tapferen Helden, der in den Dungeon stieg, gegen Monster kämpfte, eine Quest erfüllte und in einem Shop verhandelte und Lebensmittel kaufte. Seine Geschichte würde für immer in den Legenden des Landes weiterleben.
