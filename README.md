@@ -17,3 +17,11 @@ This [work] by [Carsten Gips] and [contributors] is licensed under [MIT].
   [Carsten Gips]: https://github.com/cagix
   [contributors]: https://github.com/Programmiermethoden-CampusMinden/prog2_ybel_gitquest/graphs/contributors
   [MIT]: LICENSE.md
+
+---HINWEIS---
+
+Ich war hier.
+
+Diese Änderung wurde auf dem Ausgangsstand des master-Branches vorgenommen, bevor der Branch end gemergt wurde.
+
+Pascal Holtmann, 05.05.2026
